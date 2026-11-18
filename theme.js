@@ -21,3 +21,12 @@
     });
   }
 })();
+
+(function(){
+  var nav=document.querySelector('header.site nav.nav-cols');
+  if(!nav || nav.querySelector('a[href="study/index.html"]')) return;
+  var link=document.createElement('a');
+  link.href='study/index.html';
+  link.textContent='study';
+  nav.appendChild(link);
+})();
