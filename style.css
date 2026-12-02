@@ -312,6 +312,22 @@ body.light .lightbox-caption{ color:#1c1c1c; }
     align-items: baseline;
 }
 
-.tier ol li > * {
-    display: inline;
+/* Stop Safari turning trailing numbers into phone links */
+a[href^="tel:"] {
+  color: inherit !important;
+  text-decoration: none !important;
+  pointer-events: none;
+  white-space: nowrap;
 }
+
+/* Keep the title in one grid column, don't let numbers fall into the rank column */
+.tier ol li {
+  grid-template-columns: 2.5rem minmax(0, 1fr);
+  align-items: baseline;
+}
+
+.tier ol li::before {
+  min-width: 0;
+  overflow: hidden;
+}
+
