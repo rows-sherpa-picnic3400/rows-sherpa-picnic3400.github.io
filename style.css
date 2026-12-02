@@ -305,3 +305,13 @@ body.light .status.wip{ background: rgba(193,68,59,.15); }
 body.light .lightbox-overlay{ background: rgba(255,255,255,.95); }
 body.light .lightbox-close{ background: rgba(255,255,255,.75); border-color: rgba(0,0,0,.15); color:#1c1c1c; }
 body.light .lightbox-caption{ color:#1c1c1c; }
+
+.tier ol li {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    align-items: baseline;
+}
+
+.tier ol li > * {
+    display: inline;
+}
